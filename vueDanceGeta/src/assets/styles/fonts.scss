@@ -1,0 +1,48 @@
+@font-face {
+    font-family: 'Winky Rough';
+    src: url('@/assets/fonts/Winky-Rough/Winky-RoughLight/WinkyRough-Light.eot');
+    src: url('@/assets/fonts/Winky-Rough/Winky-RoughLight/WinkyRough-Light.eot?#iefix') format('embedded-opentype'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughLight/WinkyRough-Light.woff2') format('woff2'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughLight/WinkyRough-Light.woff') format('woff'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughLight/WinkyRough-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Winky Rough';
+    src: url('@/assets/fonts/Winky-Rough/Winky-RoughMedium/WinkyRough-Medium.eot');
+    src: url('@/assets/fonts/Winky-Rough/Winky-RoughMedium/WinkyRough-Medium.eot?#iefix') format('embedded-opentype'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughMedium/WinkyRough-Medium.woff2') format('woff2'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughMedium/WinkyRough-Medium.woff') format('woff'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughMedium/WinkyRough-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Winky Rough';
+    src: url('@/assets/fonts/Winky-Rough/Winky-RoughBold/WinkyRough-Bold.eot');
+    src: url('@/assets/fonts/Winky-Rough/Winky-RoughBold/WinkyRough-Bold.eot?#iefix') format('embedded-opentype'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughBold/WinkyRough-Bold.woff2') format('woff2'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughBold/WinkyRough-Bold.woff') format('woff'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughBold/WinkyRough-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Winky Rough';
+    src: url('@/assets/fonts/Winky-Rough/Winky-RoughRegular/WinkyRough-Regular.eot');
+    src: url('@/assets/fonts/Winky-Rough/Winky-RoughRegular/WinkyRough-Regular.eot?#iefix') format('embedded-opentype'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughRegular/WinkyRough-Regular.woff2') format('woff2'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughRegular/WinkyRough-Regular.woff') format('woff'),
+        url('@/assets/fonts/Winky-Rough/Winky-RoughRegular/WinkyRough-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

@@ -1,0 +1,46 @@
+@use '@/assets/styles/variables' as *;
+
+*
+{
+	font-family: $font-primary;
+	margin: 0;
+	padding: 0;
+	border:0;
+	box-sizing: border-box;
+}
+ul
+{
+	list-style-type: none;
+}
+a
+{
+	text-decoration: none;
+}
+.container
+{
+	max-width: 1232px;
+	margin: 0 auto;
+	width: 100%;
+	padding: 0 16px;
+}
+.container-flex
+{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+header
+{
+	padding: 30px 0px;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('@/assets/images/backgroundDanceGeta.jpg');
+    background-size: cover;       /* Растягивает изображение на всю область */
+    background-position: center;   /* Центрирует изображение */
+    background-attachment: fixed;  /* Фиксирует фон при прокрутке */
+    background-repeat: no-repeat;  /* Отключает повторение изображения */ 
+
+}
+
